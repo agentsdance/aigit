@@ -172,10 +172,10 @@ aigit commit --from-agent /path/to/response.json --yes
 ### 使用自己的 AI API Key 生成提交信息
 
 ```shell
-$ aigit auth add gemini AIzaSyCb56bjWn02e2v4s_TxHMDnHbSJQSx_tu8
+$ aigit auth add gemini "<YOUR_GEMINI_API_KEY>"
 Successfully added API key for gemini
 
-$ aigit auth add doubao 6e3e438c-a380-4ed5-b597-e01cb82bc4df
+$ aigit auth add doubao "<YOUR_DOUBAO_API_KEY>"
 Successfully added API key for doubao
 
 $ aigit auth ls
